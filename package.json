@@ -1,0 +1,29 @@
+{
+  "name": "selagi-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SELAGI - marketplace pangan surplus untuk toko kelontong dan pembeli (Tim Arunika, Politeknik Negeri Malang)",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server.js",
+    "build": "vite build",
+    "start": "vite build && node server.js",
+    "serve": "node server.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "5.1.0",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "1.4.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
